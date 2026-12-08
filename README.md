@@ -1,8 +1,8 @@
 # Funniest CAPTCHA One-Liner
 
-![make.fun](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15.svg)
-![rank](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/Wibuhekeltzy/makefun-captcha-line/rank.svg)
-![reward](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/Wibuhekeltzy/makefun-captcha-line/reward.svg)
+[![make.fun](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/Wibuhekeltzy/makefun-captcha-line/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/Wibuhekeltzy/makefun-captcha-line/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
 
 Entry for the make.fun bounty:
 https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15
